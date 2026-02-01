@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1 Score,AUC,Positive Rate,Training Time,Inference Time
+CNN,0.7590,0.1933,0.6955,0.2923,0.7803,0.2613,23359.2 s,59.9 s
+CheXNet,0.7867,0.2357,0.6573,0.3209,0.8181,0.2297,7270.6 s,45.6 s
+VisionTransformer,0.8044,0.2246,0.6779,0.3296,0.8054,0.2141,4049.8 s,17.1 s
+Ensemble,0.5994,0.2344,0.6879,0.3053,0.7336,0.4201,453.9 s,113.9 s
